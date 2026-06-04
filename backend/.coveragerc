@@ -1,0 +1,7 @@
+[run]
+source = rides
+omit =
+    rides/migrations/*
+    rides/management/*
+    rides/admin.py
+    rides/apps.py
